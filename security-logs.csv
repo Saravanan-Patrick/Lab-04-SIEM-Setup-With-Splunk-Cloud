@@ -1,0 +1,1037 @@
+"EventID","MachineName","Data","Index","Category","CategoryNumber","EntryType","Message","Source","ReplacementStrings","InstanceId","TimeGenerated","TimeWritten","UserName","Site","Container"
+"4798","DESKTOP-SDHF3AV","System.Byte[]","43487","(13824)","13824","SuccessAudit","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+
+User:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+
+Process Information:
+	Process ID:		0x2e0
+	Process Name:		C:\Windows\explorer.exe","Microsoft-Windows-Security-Auditing","System.String[]","4798","17/03/2026 21:57:09","17/03/2026 21:57:09",,,
+"4798","DESKTOP-SDHF3AV","System.Byte[]","43486","(13824)","13824","SuccessAudit","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+
+User:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+
+Process Information:
+	Process ID:		0x2e0
+	Process Name:		C:\Windows\explorer.exe","Microsoft-Windows-Security-Auditing","System.String[]","4798","17/03/2026 21:56:24","17/03/2026 21:56:24",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43485","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73a5f
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:54:11","17/03/2026 21:54:11",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43484","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73a5f
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:54:11","17/03/2026 21:54:11",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43483","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73a5f
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:54:11","17/03/2026 21:54:11",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43482","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73a5f
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:54:11","17/03/2026 21:54:11",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43481","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73a5f
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:54:11","17/03/2026 21:54:11",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43480","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73a5f
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:54:11","17/03/2026 21:54:11",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43479","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73a5f
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:54:11","17/03/2026 21:54:11",,,
+"4798","DESKTOP-SDHF3AV","System.Byte[]","43478","(13824)","13824","SuccessAudit","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+
+User:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+
+Process Information:
+	Process ID:		0x2e0
+	Process Name:		C:\Windows\explorer.exe","Microsoft-Windows-Security-Auditing","System.String[]","4798","17/03/2026 21:54:01","17/03/2026 21:54:01",,,
+"4798","DESKTOP-SDHF3AV","System.Byte[]","43477","(13824)","13824","SuccessAudit","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+
+User:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+
+Process Information:
+	Process ID:		0x2e0
+	Process Name:		C:\Windows\explorer.exe","Microsoft-Windows-Security-Auditing","System.String[]","4798","17/03/2026 21:53:09","17/03/2026 21:53:09",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43476","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43475","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43474","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43473","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43472","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43471","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43470","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43469","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43468","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43467","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43466","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43465","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43464","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43463","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43462","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43461","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43460","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43459","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43458","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43457","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43456","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43455","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43454","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43453","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43452","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43451","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43450","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43449","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43448","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43447","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43446","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43445","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43444","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43443","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43442","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43441","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43440","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43439","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43438","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43437","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43436","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43435","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43434","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8099
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43433","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43432","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43431","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43430","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43429","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43428","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43427","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43426","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43425","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43424","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43423","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43422","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43421","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43420","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43419","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:25","17/03/2026 21:52:25",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43418","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:24","17/03/2026 21:52:24",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43417","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:24","17/03/2026 21:52:24",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43416","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:24","17/03/2026 21:52:24",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43415","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:24","17/03/2026 21:52:24",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43414","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:24","17/03/2026 21:52:24",,,
+"4798","DESKTOP-SDHF3AV","System.Byte[]","43413","(13824)","13824","SuccessAudit","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+
+User:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+
+Process Information:
+	Process ID:		0x2e0
+	Process Name:		C:\Windows\explorer.exe","Microsoft-Windows-Security-Auditing","System.String[]","4798","17/03/2026 21:52:23","17/03/2026 21:52:23",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43412","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:23","17/03/2026 21:52:23",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43411","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:23","17/03/2026 21:52:23",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43410","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:22","17/03/2026 21:52:22",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43409","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:22","17/03/2026 21:52:22",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43408","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:15","17/03/2026 21:52:15",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43407","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:15","17/03/2026 21:52:15",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43406","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:15","17/03/2026 21:52:15",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43405","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:14","17/03/2026 21:52:14",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43404","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:14","17/03/2026 21:52:14",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43403","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-19
+	Account Name:		LOCAL SERVICE
+	Account Domain:		NT AUTHORITY
+	Logon ID:		0x3e5
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:52:14","17/03/2026 21:52:14",,,
+"4798","DESKTOP-SDHF3AV","System.Byte[]","43402","(13824)","13824","SuccessAudit","A user's local group membership was enumerated.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+
+User:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+
+Process Information:
+	Process ID:		0x2e0
+	Process Name:		C:\Windows\explorer.exe","Microsoft-Windows-Security-Auditing","System.String[]","4798","17/03/2026 21:51:49","17/03/2026 21:51:49",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43401","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43400","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43399","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43398","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43397","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43396","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43395","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43394","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43393","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43392","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43391","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43390","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43389","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
+"5379","DESKTOP-SDHF3AV","System.Byte[]","43388","(13824)","13824","SuccessAudit","Credential Manager credentials were read.
+
+Subject:
+	Security ID:		S-1-5-21-1584132682-1228506585-3720990659-1001
+	Account Name:		Saro
+	Account Domain:		DESKTOP-SDHF3AV
+	Logon ID:		0x73af2
+	Read Operation:		%%8100
+
+This event occurs when a user performs a read operation on stored credentials in Credential Manager.","Microsoft-Windows-Security-Auditing","System.String[]","5379","17/03/2026 21:51:45","17/03/2026 21:51:45",,,
