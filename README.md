@@ -1,4 +1,4 @@
-# Lab-04-SIEM-Setup-With-Splunk-Cloud
+# Lab-04-SIEM-Splunk-Detection
 
 Windows Security Log Analysis | SPL Queries | SOC Dashboard
 
